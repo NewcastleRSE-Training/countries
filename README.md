@@ -13,7 +13,7 @@ Countries:
 
 ----
 This repository has a protected main branch:
-Branch: Protection Rules
+Branch: Protection Rules https://github.com/NewcastleRSE-Training/countries/settings/branch_protection_rules/new
 - Branch name pattern: main
 - Require a pull rquest before merging
 - Require approvals = 1
